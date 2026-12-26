@@ -1,0 +1,41 @@
+{
+  "ts": 1798285626,
+  "symbol": "ETHUSDT",
+  "interval": "1h",
+  "bars": 1000,
+  "strategy": "bollinger_reversion_v6",
+  "params": {},
+  "full": {
+    "final_equity": 986.98,
+    "return_pct": -1.3,
+    "buy_hold_pct": -14.23,
+    "excess_pct": 12.93,
+    "max_drawdown_pct": 24.16,
+    "sharpe": 0.04,
+    "trades": 41,
+    "win_rate_pct": 60.0,
+    "total_fees_usd": 38.98
+  },
+  "in_sample_70pct": {
+    "final_equity": 916.65,
+    "return_pct": -8.34,
+    "buy_hold_pct": -19.9,
+    "excess_pct": 11.57,
+    "max_drawdown_pct": 24.16,
+    "sharpe": -0.39,
+    "trades": 8,
+    "win_rate_pct": 25.0,
+    "total_fees_usd": 7.78
+  },
+  "out_of_sample_30pct": {
+    "final_equity": 1076.73,
+    "return_pct": 7.67,
+    "buy_hold_pct": 7.08,
+    "excess_pct": 0.59,
+    "max_drawdown_pct": 11.94,
+    "sharpe": 0.77,
+    "trades": 33,
+    "win_rate_pct": 68.8,
+    "total_fees_usd": 34.04
+  }
+}
