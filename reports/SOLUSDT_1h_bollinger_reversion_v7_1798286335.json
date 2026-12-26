@@ -1,0 +1,41 @@
+{
+  "ts": 1798286335,
+  "symbol": "SOLUSDT",
+  "interval": "1h",
+  "bars": 1000,
+  "strategy": "bollinger_reversion_v7",
+  "params": {},
+  "full": {
+    "final_equity": 931.78,
+    "return_pct": -6.82,
+    "buy_hold_pct": -16.94,
+    "excess_pct": 10.12,
+    "max_drawdown_pct": 8.35,
+    "sharpe": -1.41,
+    "trades": 33,
+    "win_rate_pct": 56.2,
+    "total_fees_usd": 30.84
+  },
+  "in_sample_70pct": {
+    "final_equity": 921.73,
+    "return_pct": -7.83,
+    "buy_hold_pct": -20.46,
+    "excess_pct": 12.63,
+    "max_drawdown_pct": 7.83,
+    "sharpe": -2.47,
+    "trades": 14,
+    "win_rate_pct": 42.9,
+    "total_fees_usd": 13.14
+  },
+  "out_of_sample_30pct": {
+    "final_equity": 1010.9,
+    "return_pct": 1.09,
+    "buy_hold_pct": 4.44,
+    "excess_pct": -3.35,
+    "max_drawdown_pct": 2.5,
+    "sharpe": 0.32,
+    "trades": 19,
+    "win_rate_pct": 66.7,
+    "total_fees_usd": 19.2
+  }
+}

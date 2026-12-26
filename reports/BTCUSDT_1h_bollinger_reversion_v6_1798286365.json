@@ -1,0 +1,41 @@
+{
+  "ts": 1798286365,
+  "symbol": "BTCUSDT",
+  "interval": "1h",
+  "bars": 1000,
+  "strategy": "bollinger_reversion_v6",
+  "params": {},
+  "full": {
+    "final_equity": 972.04,
+    "return_pct": -2.8,
+    "buy_hold_pct": -25.0,
+    "excess_pct": 22.2,
+    "max_drawdown_pct": 5.39,
+    "sharpe": -0.58,
+    "trades": 28,
+    "win_rate_pct": 50.0,
+    "total_fees_usd": 27.85
+  },
+  "in_sample_70pct": {
+    "final_equity": 1019.18,
+    "return_pct": 1.92,
+    "buy_hold_pct": -27.58,
+    "excess_pct": 29.5,
+    "max_drawdown_pct": 2.78,
+    "sharpe": 0.64,
+    "trades": 4,
+    "win_rate_pct": 100.0,
+    "total_fees_usd": 4.06
+  },
+  "out_of_sample_30pct": {
+    "final_equity": 953.74,
+    "return_pct": -4.63,
+    "buy_hold_pct": 3.56,
+    "excess_pct": -8.19,
+    "max_drawdown_pct": 5.39,
+    "sharpe": -1.31,
+    "trades": 24,
+    "win_rate_pct": 41.7,
+    "total_fees_usd": 23.35
+  }
+}
