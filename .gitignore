@@ -1,5 +1,7 @@
-data/
+data/*.json
 paper_portfolio.json
 paper_trades.jsonl
+paper_equity_history.jsonl
+gpt_inbox/
 __pycache__/
 *.pyc
